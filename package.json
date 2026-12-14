@@ -1,0 +1,3 @@
+{ "name": "measurement-golive-planner", "version": "1.0.0", "private": true, "description": "Go-live plan for a new client's first AMC audience-measurement workflow",
+  "scripts": { "build": "node build-pages.js", "test": "node test/run.js && node test/agent.js", "start": "node build-pages.js && node server.js", "deploy": "node build-pages.js && npx wrangler deploy" },
+  "engines": { "node": ">=18" } }

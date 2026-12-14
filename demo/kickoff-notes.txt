@@ -1,0 +1,13 @@
+Contract signed Dec 11. First workflow: audience measurement on Amazon, to see which CRM segments drive new-to-brand sales.
+The CRM table is CRM.CUSTOMERS in Snowflake, about 180,000 customers. Dana's team owns it.
+Break results out by customer status, segment and region, plus loyalty tier if it fits.
+Keep all eight segments separate. That is how the brand team plans media.
+Region can be coarse. Four US regions would be fine for the CMO.
+The agency's last AMC upload matched about 40% of emails.
+The AMC instance belongs to the agency, Northpoint Media. Priya will ask them to add us.
+Legal must sign off before any customer data goes to Amazon. Their reviews take 10 business days.
+The CMO wants the first dashboard at the QBR on Jan 6.
+Results should land in ANALYTICS.MEASUREMENT_OUT so Marco's team can join them to finance data.
+Old loyalty-app signups were hashed with MD5 before 2023. Not sure they were ever rehashed.
+Segment codes: S1 New puppy, S2 Multi-pet, S3 Premium diet, S4 Value bulk, S5 Cat-first, S6 Senior pet, S7 Subscription, S8 Gifting.
+Maybe look at Google Ads later, not for the first workflow.

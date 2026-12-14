@@ -1,0 +1,7 @@
+system,category,purpose,access,grants,owner,lead_business_days,note
+Snowflake,warehouse,source,granted,read: CRM.CUSTOMERS,Dana Ortiz (data engineering),,
+Snowflake,warehouse,writeback,requested,write: ANALYTICS.MEASUREMENT_OUT,Dana Ortiz (data engineering),5,IT ticket opened Dec 12
+Amazon Ads,ads,advertiser,granted,advertiser: Brightwell US,Priya Nair (ecommerce),,
+Amazon Marketing Cloud,amc,instance,none,,Priya Nair (ecommerce),3,Instance belongs to the agency
+Superset,bi,dashboard,granted,dashboard: create,Marco Bell (analytics),,
+Google Ads,ads,search,granted,read: reports,Priya Nair (ecommerce),,

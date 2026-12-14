@@ -1,0 +1,973 @@
+status,segment_code,census_division,loyalty_tier,customers
+New,S1,"New England",None,150
+New,S1,"New England",Bronze,69
+New,S1,"New England",Silver,39
+New,S1,"New England",Gold,17
+New,S1,"Middle Atlantic",None,441
+New,S1,"Middle Atlantic",Bronze,184
+New,S1,"Middle Atlantic",Silver,89
+New,S1,"Middle Atlantic",Gold,44
+New,S1,"East North Central",None,481
+New,S1,"East North Central",Bronze,209
+New,S1,"East North Central",Silver,118
+New,S1,"East North Central",Gold,56
+New,S1,"West North Central",None,211
+New,S1,"West North Central",Bronze,103
+New,S1,"West North Central",Silver,58
+New,S1,"West North Central",Gold,21
+New,S1,"South Atlantic",None,616
+New,S1,"South Atlantic",Bronze,289
+New,S1,"South Atlantic",Silver,168
+New,S1,"South Atlantic",Gold,72
+New,S1,"East South Central",None,205
+New,S1,"East South Central",Bronze,81
+New,S1,"East South Central",Silver,52
+New,S1,"East South Central",Gold,22
+New,S1,"West South Central",None,406
+New,S1,"West South Central",Bronze,209
+New,S1,"West South Central",Silver,116
+New,S1,"West South Central",Gold,49
+New,S1,"Mountain",None,236
+New,S1,"Mountain",Bronze,118
+New,S1,"Mountain",Silver,59
+New,S1,"Mountain",Gold,24
+New,S1,"Pacific",None,589
+New,S1,"Pacific",Bronze,285
+New,S1,"Pacific",Silver,131
+New,S1,"Pacific",Gold,54
+New,S2,"New England",None,130
+New,S2,"New England",Bronze,53
+New,S2,"New England",Silver,31
+New,S2,"New England",Gold,14
+New,S2,"Middle Atlantic",None,357
+New,S2,"Middle Atlantic",Bronze,131
+New,S2,"Middle Atlantic",Silver,91
+New,S2,"Middle Atlantic",Gold,39
+New,S2,"East North Central",None,364
+New,S2,"East North Central",Bronze,147
+New,S2,"East North Central",Silver,84
+New,S2,"East North Central",Gold,45
+New,S2,"West North Central",None,175
+New,S2,"West North Central",Bronze,80
+New,S2,"West North Central",Silver,41
+New,S2,"West North Central",Gold,19
+New,S2,"South Atlantic",None,591
+New,S2,"South Atlantic",Bronze,220
+New,S2,"South Atlantic",Silver,147
+New,S2,"South Atlantic",Gold,52
+New,S2,"East South Central",None,159
+New,S2,"East South Central",Bronze,76
+New,S2,"East South Central",Silver,47
+New,S2,"East South Central",Gold,17
+New,S2,"West South Central",None,333
+New,S2,"West South Central",Bronze,146
+New,S2,"West South Central",Silver,74
+New,S2,"West South Central",Gold,39
+New,S2,"Mountain",None,197
+New,S2,"Mountain",Bronze,99
+New,S2,"Mountain",Silver,48
+New,S2,"Mountain",Gold,22
+New,S2,"Pacific",None,424
+New,S2,"Pacific",Bronze,223
+New,S2,"Pacific",Silver,102
+New,S2,"Pacific",Gold,43
+New,S3,"New England",None,104
+New,S3,"New England",Bronze,47
+New,S3,"New England",Silver,23
+New,S3,"New England",Gold,10
+New,S3,"Middle Atlantic",None,256
+New,S3,"Middle Atlantic",Bronze,137
+New,S3,"Middle Atlantic",Silver,75
+New,S3,"Middle Atlantic",Gold,30
+New,S3,"East North Central",None,302
+New,S3,"East North Central",Bronze,159
+New,S3,"East North Central",Silver,81
+New,S3,"East North Central",Gold,33
+New,S3,"West North Central",None,136
+New,S3,"West North Central",Bronze,66
+New,S3,"West North Central",Silver,31
+New,S3,"West North Central",Gold,18
+New,S3,"South Atlantic",None,428
+New,S3,"South Atlantic",Bronze,201
+New,S3,"South Atlantic",Silver,103
+New,S3,"South Atlantic",Gold,43
+New,S3,"East South Central",None,143
+New,S3,"East South Central",Bronze,61
+New,S3,"East South Central",Silver,34
+New,S3,"East South Central",Gold,13
+New,S3,"West South Central",None,282
+New,S3,"West South Central",Bronze,131
+New,S3,"West South Central",Silver,79
+New,S3,"West South Central",Gold,34
+New,S3,"Mountain",None,171
+New,S3,"Mountain",Bronze,78
+New,S3,"Mountain",Silver,43
+New,S3,"Mountain",Gold,18
+New,S3,"Pacific",None,321
+New,S3,"Pacific",Bronze,174
+New,S3,"Pacific",Silver,97
+New,S3,"Pacific",Gold,46
+New,S4,"New England",None,99
+New,S4,"New England",Bronze,38
+New,S4,"New England",Silver,21
+New,S4,"New England",Gold,11
+New,S4,"Middle Atlantic",None,282
+New,S4,"Middle Atlantic",Bronze,107
+New,S4,"Middle Atlantic",Silver,71
+New,S4,"Middle Atlantic",Gold,26
+New,S4,"East North Central",None,311
+New,S4,"East North Central",Bronze,137
+New,S4,"East North Central",Silver,64
+New,S4,"East North Central",Gold,29
+New,S4,"West North Central",None,140
+New,S4,"West North Central",Bronze,61
+New,S4,"West North Central",Silver,35
+New,S4,"West North Central",Gold,13
+New,S4,"South Atlantic",None,450
+New,S4,"South Atlantic",Bronze,181
+New,S4,"South Atlantic",Silver,94
+New,S4,"South Atlantic",Gold,47
+New,S4,"East South Central",None,119
+New,S4,"East South Central",Bronze,51
+New,S4,"East South Central",Silver,34
+New,S4,"East South Central",Gold,15
+New,S4,"West South Central",None,277
+New,S4,"West South Central",Bronze,100
+New,S4,"West South Central",Silver,64
+New,S4,"West South Central",Gold,31
+New,S4,"Mountain",None,158
+New,S4,"Mountain",Bronze,74
+New,S4,"Mountain",Silver,41
+New,S4,"Mountain",Gold,14
+New,S4,"Pacific",None,339
+New,S4,"Pacific",Bronze,154
+New,S4,"Pacific",Silver,78
+New,S4,"Pacific",Gold,40
+New,S5,"New England",None,68
+New,S5,"New England",Bronze,31
+New,S5,"New England",Silver,23
+New,S5,"New England",Gold,9
+New,S5,"Middle Atlantic",None,222
+New,S5,"Middle Atlantic",Bronze,105
+New,S5,"Middle Atlantic",Silver,60
+New,S5,"Middle Atlantic",Gold,26
+New,S5,"East North Central",None,211
+New,S5,"East North Central",Bronze,100
+New,S5,"East North Central",Silver,64
+New,S5,"East North Central",Gold,26
+New,S5,"West North Central",None,110
+New,S5,"West North Central",Bronze,52
+New,S5,"West North Central",Silver,25
+New,S5,"West North Central",Gold,11
+New,S5,"South Atlantic",None,353
+New,S5,"South Atlantic",Bronze,151
+New,S5,"South Atlantic",Silver,89
+New,S5,"South Atlantic",Gold,42
+New,S5,"East South Central",None,102
+New,S5,"East South Central",Bronze,45
+New,S5,"East South Central",Silver,27
+New,S5,"East South Central",Gold,11
+New,S5,"West South Central",None,249
+New,S5,"West South Central",Bronze,93
+New,S5,"West South Central",Silver,55
+New,S5,"West South Central",Gold,22
+New,S5,"Mountain",None,138
+New,S5,"Mountain",Bronze,56
+New,S5,"Mountain",Silver,34
+New,S5,"Mountain",Gold,15
+New,S5,"Pacific",None,245
+New,S5,"Pacific",Bronze,116
+New,S5,"Pacific",Silver,66
+New,S5,"Pacific",Gold,34
+New,S6,"New England",None,63
+New,S6,"New England",Bronze,35
+New,S6,"New England",Silver,16
+New,S6,"New England",Gold,8
+New,S6,"Middle Atlantic",None,209
+New,S6,"Middle Atlantic",Bronze,93
+New,S6,"Middle Atlantic",Silver,53
+New,S6,"Middle Atlantic",Gold,18
+New,S6,"East North Central",None,194
+New,S6,"East North Central",Bronze,108
+New,S6,"East North Central",Silver,52
+New,S6,"East North Central",Gold,21
+New,S6,"West North Central",None,98
+New,S6,"West North Central",Bronze,41
+New,S6,"West North Central",Silver,29
+New,S6,"West North Central",Gold,12
+New,S6,"South Atlantic",None,346
+New,S6,"South Atlantic",Bronze,151
+New,S6,"South Atlantic",Silver,89
+New,S6,"South Atlantic",Gold,38
+New,S6,"East South Central",None,92
+New,S6,"East South Central",Bronze,47
+New,S6,"East South Central",Silver,22
+New,S6,"East South Central",Gold,9
+New,S6,"West South Central",None,177
+New,S6,"West South Central",Bronze,93
+New,S6,"West South Central",Silver,43
+New,S6,"West South Central",Gold,22
+New,S6,"Mountain",None,135
+New,S6,"Mountain",Bronze,60
+New,S6,"Mountain",Silver,30
+New,S6,"Mountain",Gold,14
+New,S6,"Pacific",None,227
+New,S6,"Pacific",Bronze,120
+New,S6,"Pacific",Silver,72
+New,S6,"Pacific",Gold,26
+New,S7,"New England",None,65
+New,S7,"New England",Bronze,23
+New,S7,"New England",Silver,16
+New,S7,"New England",Gold,6
+New,S7,"Middle Atlantic",None,172
+New,S7,"Middle Atlantic",Bronze,79
+New,S7,"Middle Atlantic",Silver,37
+New,S7,"Middle Atlantic",Gold,16
+New,S7,"East North Central",None,174
+New,S7,"East North Central",Bronze,71
+New,S7,"East North Central",Silver,41
+New,S7,"East North Central",Gold,17
+New,S7,"West North Central",None,72
+New,S7,"West North Central",Bronze,42
+New,S7,"West North Central",Silver,21
+New,S7,"West North Central",Gold,9
+New,S7,"South Atlantic",None,239
+New,S7,"South Atlantic",Bronze,133
+New,S7,"South Atlantic",Silver,58
+New,S7,"South Atlantic",Gold,31
+New,S7,"East South Central",None,71
+New,S7,"East South Central",Bronze,30
+New,S7,"East South Central",Silver,19
+New,S7,"East South Central",Gold,8
+New,S7,"West South Central",None,141
+New,S7,"West South Central",Bronze,69
+New,S7,"West South Central",Silver,36
+New,S7,"West South Central",Gold,19
+New,S7,"Mountain",None,97
+New,S7,"Mountain",Bronze,43
+New,S7,"Mountain",Silver,28
+New,S7,"Mountain",Gold,10
+New,S7,"Pacific",None,213
+New,S7,"Pacific",Bronze,96
+New,S7,"Pacific",Silver,49
+New,S7,"Pacific",Gold,23
+New,S8,"New England",None,32
+New,S8,"New England",Bronze,12
+New,S8,"New England",Silver,7
+New,S8,"New England",Gold,3
+New,S8,"Middle Atlantic",None,68
+New,S8,"Middle Atlantic",Bronze,32
+New,S8,"Middle Atlantic",Silver,20
+New,S8,"Middle Atlantic",Gold,7
+New,S8,"East North Central",None,78
+New,S8,"East North Central",Bronze,43
+New,S8,"East North Central",Silver,20
+New,S8,"East North Central",Gold,9
+New,S8,"West North Central",None,40
+New,S8,"West North Central",Bronze,20
+New,S8,"West North Central",Silver,11
+New,S8,"West North Central",Gold,5
+New,S8,"South Atlantic",None,137
+New,S8,"South Atlantic",Bronze,57
+New,S8,"South Atlantic",Silver,36
+New,S8,"South Atlantic",Gold,16
+New,S8,"East South Central",None,36
+New,S8,"East South Central",Bronze,18
+New,S8,"East South Central",Silver,8
+New,S8,"East South Central",Gold,4
+New,S8,"West South Central",None,80
+New,S8,"West South Central",Bronze,38
+New,S8,"West South Central",Silver,18
+New,S8,"West South Central",Gold,10
+New,S8,"Mountain",None,53
+New,S8,"Mountain",Bronze,19
+New,S8,"Mountain",Silver,14
+New,S8,"Mountain",Gold,5
+New,S8,"Pacific",None,111
+New,S8,"Pacific",Bronze,49
+New,S8,"Pacific",Silver,29
+New,S8,"Pacific",Gold,13
+New,,"New England",None,14
+New,,"New England",Bronze,6
+New,,"New England",Silver,3
+New,,"New England",Gold,2
+New,,"Middle Atlantic",None,40
+New,,"Middle Atlantic",Bronze,15
+New,,"Middle Atlantic",Silver,10
+New,,"Middle Atlantic",Gold,4
+New,,"East North Central",None,43
+New,,"East North Central",Bronze,22
+New,,"East North Central",Silver,11
+New,,"East North Central",Gold,5
+New,,"West North Central",None,22
+New,,"West North Central",Bronze,8
+New,,"West North Central",Silver,5
+New,,"West North Central",Gold,2
+New,,"South Atlantic",None,56
+New,,"South Atlantic",Bronze,33
+New,,"South Atlantic",Silver,15
+New,,"South Atlantic",Gold,7
+New,,"East South Central",None,18
+New,,"East South Central",Bronze,8
+New,,"East South Central",Silver,5
+New,,"East South Central",Gold,2
+New,,"West South Central",None,41
+New,,"West South Central",Bronze,21
+New,,"West South Central",Silver,10
+New,,"West South Central",Gold,5
+New,,"Mountain",None,24
+New,,"Mountain",Bronze,10
+New,,"Mountain",Silver,6
+New,,"Mountain",Gold,3
+New,,"Pacific",None,46
+New,,"Pacific",Bronze,24
+New,,"Pacific",Silver,13
+New,,"Pacific",Gold,6
+Active,S1,"New England",None,472
+Active,S1,"New England",Bronze,193
+Active,S1,"New England",Silver,125
+Active,S1,"New England",Gold,48
+Active,S1,"Middle Atlantic",None,1173
+Active,S1,"Middle Atlantic",Bronze,499
+Active,S1,"Middle Atlantic",Silver,354
+Active,S1,"Middle Atlantic",Gold,132
+Active,S1,"East North Central",None,1280
+Active,S1,"East North Central",Bronze,676
+Active,S1,"East North Central",Silver,365
+Active,S1,"East North Central",Gold,144
+Active,S1,"West North Central",None,587
+Active,S1,"West North Central",Bronze,267
+Active,S1,"West North Central",Silver,166
+Active,S1,"West North Central",Gold,83
+Active,S1,"South Atlantic",None,2079
+Active,S1,"South Atlantic",Bronze,1086
+Active,S1,"South Atlantic",Silver,517
+Active,S1,"South Atlantic",Gold,222
+Active,S1,"East South Central",None,644
+Active,S1,"East South Central",Bronze,242
+Active,S1,"East South Central",Silver,153
+Active,S1,"East South Central",Gold,69
+Active,S1,"West South Central",None,1414
+Active,S1,"West South Central",Bronze,628
+Active,S1,"West South Central",Silver,343
+Active,S1,"West South Central",Gold,161
+Active,S1,"Mountain",None,809
+Active,S1,"Mountain",Bronze,319
+Active,S1,"Mountain",Silver,174
+Active,S1,"Mountain",Gold,76
+Active,S1,"Pacific",None,1570
+Active,S1,"Pacific",Bronze,862
+Active,S1,"Pacific",Silver,391
+Active,S1,"Pacific",Gold,166
+Active,S2,"New England",None,329
+Active,S2,"New England",Bronze,190
+Active,S2,"New England",Silver,104
+Active,S2,"New England",Gold,35
+Active,S2,"Middle Atlantic",None,971
+Active,S2,"Middle Atlantic",Bronze,392
+Active,S2,"Middle Atlantic",Silver,236
+Active,S2,"Middle Atlantic",Gold,120
+Active,S2,"East North Central",None,1168
+Active,S2,"East North Central",Bronze,456
+Active,S2,"East North Central",Silver,259
+Active,S2,"East North Central",Gold,110
+Active,S2,"West North Central",None,527
+Active,S2,"West North Central",Bronze,249
+Active,S2,"West North Central",Silver,119
+Active,S2,"West North Central",Gold,66
+Active,S2,"South Atlantic",None,1938
+Active,S2,"South Atlantic",Bronze,724
+Active,S2,"South Atlantic",Silver,419
+Active,S2,"South Atlantic",Gold,166
+Active,S2,"East South Central",None,453
+Active,S2,"East South Central",Bronze,197
+Active,S2,"East South Central",Silver,125
+Active,S2,"East South Central",Gold,59
+Active,S2,"West South Central",None,1138
+Active,S2,"West South Central",Bronze,463
+Active,S2,"West South Central",Silver,296
+Active,S2,"West South Central",Gold,114
+Active,S2,"Mountain",None,595
+Active,S2,"Mountain",Bronze,297
+Active,S2,"Mountain",Silver,168
+Active,S2,"Mountain",Gold,72
+Active,S2,"Pacific",None,1344
+Active,S2,"Pacific",Bronze,670
+Active,S2,"Pacific",Silver,350
+Active,S2,"Pacific",Gold,147
+Active,S3,"New England",None,304
+Active,S3,"New England",Bronze,162
+Active,S3,"New England",Silver,75
+Active,S3,"New England",Gold,35
+Active,S3,"Middle Atlantic",None,723
+Active,S3,"Middle Atlantic",Bronze,393
+Active,S3,"Middle Atlantic",Silver,188
+Active,S3,"Middle Atlantic",Gold,94
+Active,S3,"East North Central",None,889
+Active,S3,"East North Central",Bronze,482
+Active,S3,"East North Central",Silver,264
+Active,S3,"East North Central",Gold,96
+Active,S3,"West North Central",None,513
+Active,S3,"West North Central",Bronze,199
+Active,S3,"West North Central",Silver,110
+Active,S3,"West North Central",Gold,45
+Active,S3,"South Atlantic",None,1213
+Active,S3,"South Atlantic",Bronze,720
+Active,S3,"South Atlantic",Silver,322
+Active,S3,"South Atlantic",Gold,156
+Active,S3,"East South Central",None,460
+Active,S3,"East South Central",Bronze,211
+Active,S3,"East South Central",Silver,95
+Active,S3,"East South Central",Gold,51
+Active,S3,"West South Central",None,840
+Active,S3,"West South Central",Bronze,400
+Active,S3,"West South Central",Silver,211
+Active,S3,"West South Central",Gold,90
+Active,S3,"Mountain",None,457
+Active,S3,"Mountain",Bronze,203
+Active,S3,"Mountain",Silver,123
+Active,S3,"Mountain",Gold,49
+Active,S3,"Pacific",None,1074
+Active,S3,"Pacific",Bronze,537
+Active,S3,"Pacific",Silver,288
+Active,S3,"Pacific",Gold,115
+Active,S4,"New England",None,291
+Active,S4,"New England",Bronze,137
+Active,S4,"New England",Silver,79
+Active,S4,"New England",Gold,36
+Active,S4,"Middle Atlantic",None,701
+Active,S4,"Middle Atlantic",Bronze,344
+Active,S4,"Middle Atlantic",Silver,174
+Active,S4,"Middle Atlantic",Gold,89
+Active,S4,"East North Central",None,851
+Active,S4,"East North Central",Bronze,367
+Active,S4,"East North Central",Silver,239
+Active,S4,"East North Central",Gold,91
+Active,S4,"West North Central",None,376
+Active,S4,"West North Central",Bronze,199
+Active,S4,"West North Central",Silver,97
+Active,S4,"West North Central",Gold,42
+Active,S4,"South Atlantic",None,1214
+Active,S4,"South Atlantic",Bronze,512
+Active,S4,"South Atlantic",Silver,295
+Active,S4,"South Atlantic",Gold,125
+Active,S4,"East South Central",None,366
+Active,S4,"East South Central",Bronze,176
+Active,S4,"East South Central",Silver,93
+Active,S4,"East South Central",Gold,48
+Active,S4,"West South Central",None,857
+Active,S4,"West South Central",Bronze,389
+Active,S4,"West South Central",Silver,192
+Active,S4,"West South Central",Gold,92
+Active,S4,"Mountain",None,471
+Active,S4,"Mountain",Bronze,245
+Active,S4,"Mountain",Silver,119
+Active,S4,"Mountain",Gold,57
+Active,S4,"Pacific",None,958
+Active,S4,"Pacific",Bronze,445
+Active,S4,"Pacific",Silver,305
+Active,S4,"Pacific",Gold,108
+Active,S5,"New England",None,213
+Active,S5,"New England",Bronze,124
+Active,S5,"New England",Silver,69
+Active,S5,"New England",Gold,25
+Active,S5,"Middle Atlantic",None,556
+Active,S5,"Middle Atlantic",Bronze,266
+Active,S5,"Middle Atlantic",Silver,166
+Active,S5,"Middle Atlantic",Gold,61
+Active,S5,"East North Central",None,803
+Active,S5,"East North Central",Bronze,368
+Active,S5,"East North Central",Silver,204
+Active,S5,"East North Central",Gold,84
+Active,S5,"West North Central",None,323
+Active,S5,"West North Central",Bronze,182
+Active,S5,"West North Central",Silver,103
+Active,S5,"West North Central",Gold,40
+Active,S5,"South Atlantic",None,988
+Active,S5,"South Atlantic",Bronze,481
+Active,S5,"South Atlantic",Silver,268
+Active,S5,"South Atlantic",Gold,122
+Active,S5,"East South Central",None,357
+Active,S5,"East South Central",Bronze,169
+Active,S5,"East South Central",Silver,72
+Active,S5,"East South Central",Gold,33
+Active,S5,"West South Central",None,659
+Active,S5,"West South Central",Bronze,351
+Active,S5,"West South Central",Silver,178
+Active,S5,"West South Central",Gold,74
+Active,S5,"Mountain",None,365
+Active,S5,"Mountain",Bronze,193
+Active,S5,"Mountain",Silver,106
+Active,S5,"Mountain",Gold,43
+Active,S5,"Pacific",None,1006
+Active,S5,"Pacific",Bronze,404
+Active,S5,"Pacific",Silver,260
+Active,S5,"Pacific",Gold,88
+Active,S6,"New England",None,205
+Active,S6,"New England",Bronze,104
+Active,S6,"New England",Silver,62
+Active,S6,"New England",Gold,23
+Active,S6,"Middle Atlantic",None,554
+Active,S6,"Middle Atlantic",Bronze,234
+Active,S6,"Middle Atlantic",Silver,144
+Active,S6,"Middle Atlantic",Gold,71
+Active,S6,"East North Central",None,775
+Active,S6,"East North Central",Bronze,295
+Active,S6,"East North Central",Silver,173
+Active,S6,"East North Central",Gold,74
+Active,S6,"West North Central",None,312
+Active,S6,"West North Central",Bronze,142
+Active,S6,"West North Central",Silver,87
+Active,S6,"West North Central",Gold,31
+Active,S6,"South Atlantic",None,962
+Active,S6,"South Atlantic",Bronze,424
+Active,S6,"South Atlantic",Silver,293
+Active,S6,"South Atlantic",Gold,99
+Active,S6,"East South Central",None,253
+Active,S6,"East South Central",Bronze,138
+Active,S6,"East South Central",Silver,69
+Active,S6,"East South Central",Gold,28
+Active,S6,"West South Central",None,679
+Active,S6,"West South Central",Bronze,298
+Active,S6,"West South Central",Silver,141
+Active,S6,"West South Central",Gold,73
+Active,S6,"Mountain",None,316
+Active,S6,"Mountain",Bronze,147
+Active,S6,"Mountain",Silver,85
+Active,S6,"Mountain",Gold,35
+Active,S6,"Pacific",None,697
+Active,S6,"Pacific",Bronze,420
+Active,S6,"Pacific",Silver,231
+Active,S6,"Pacific",Gold,96
+Active,S7,"New England",None,186
+Active,S7,"New England",Bronze,83
+Active,S7,"New England",Silver,49
+Active,S7,"New England",Gold,18
+Active,S7,"Middle Atlantic",None,411
+Active,S7,"Middle Atlantic",Bronze,209
+Active,S7,"Middle Atlantic",Silver,107
+Active,S7,"Middle Atlantic",Gold,48
+Active,S7,"East North Central",None,539
+Active,S7,"East North Central",Bronze,236
+Active,S7,"East North Central",Silver,125
+Active,S7,"East North Central",Gold,67
+Active,S7,"West North Central",None,256
+Active,S7,"West North Central",Bronze,130
+Active,S7,"West North Central",Silver,70
+Active,S7,"West North Central",Gold,25
+Active,S7,"South Atlantic",None,816
+Active,S7,"South Atlantic",Bronze,387
+Active,S7,"South Atlantic",Silver,177
+Active,S7,"South Atlantic",Gold,86
+Active,S7,"East South Central",None,252
+Active,S7,"East South Central",Bronze,119
+Active,S7,"East South Central",Silver,58
+Active,S7,"East South Central",Gold,27
+Active,S7,"West South Central",None,487
+Active,S7,"West South Central",Bronze,206
+Active,S7,"West South Central",Silver,129
+Active,S7,"West South Central",Gold,62
+Active,S7,"Mountain",None,271
+Active,S7,"Mountain",Bronze,118
+Active,S7,"Mountain",Silver,72
+Active,S7,"Mountain",Gold,32
+Active,S7,"Pacific",None,615
+Active,S7,"Pacific",Bronze,320
+Active,S7,"Pacific",Silver,190
+Active,S7,"Pacific",Gold,70
+Active,S8,"New England",None,86
+Active,S8,"New England",Bronze,36
+Active,S8,"New England",Silver,24
+Active,S8,"New England",Gold,10
+Active,S8,"Middle Atlantic",None,220
+Active,S8,"Middle Atlantic",Bronze,96
+Active,S8,"Middle Atlantic",Silver,52
+Active,S8,"Middle Atlantic",Gold,26
+Active,S8,"East North Central",None,252
+Active,S8,"East North Central",Bronze,130
+Active,S8,"East North Central",Silver,68
+Active,S8,"East North Central",Gold,33
+Active,S8,"West North Central",None,142
+Active,S8,"West North Central",Bronze,52
+Active,S8,"West North Central",Silver,31
+Active,S8,"West North Central",Gold,14
+Active,S8,"South Atlantic",None,379
+Active,S8,"South Atlantic",Bronze,165
+Active,S8,"South Atlantic",Silver,113
+Active,S8,"South Atlantic",Gold,40
+Active,S8,"East South Central",None,121
+Active,S8,"East South Central",Bronze,47
+Active,S8,"East South Central",Silver,30
+Active,S8,"East South Central",Gold,13
+Active,S8,"West South Central",None,265
+Active,S8,"West South Central",Bronze,112
+Active,S8,"West South Central",Silver,63
+Active,S8,"West South Central",Gold,31
+Active,S8,"Mountain",None,132
+Active,S8,"Mountain",Bronze,72
+Active,S8,"Mountain",Silver,37
+Active,S8,"Mountain",Gold,17
+Active,S8,"Pacific",None,337
+Active,S8,"Pacific",Bronze,159
+Active,S8,"Pacific",Silver,83
+Active,S8,"Pacific",Gold,38
+Active,,"New England",None,38
+Active,,"New England",Bronze,19
+Active,,"New England",Silver,11
+Active,,"New England",Gold,5
+Active,,"Middle Atlantic",None,115
+Active,,"Middle Atlantic",Bronze,57
+Active,,"Middle Atlantic",Silver,31
+Active,,"Middle Atlantic",Gold,14
+Active,,"East North Central",None,152
+Active,,"East North Central",Bronze,54
+Active,,"East North Central",Silver,38
+Active,,"East North Central",Gold,16
+Active,,"West North Central",None,65
+Active,,"West North Central",Bronze,30
+Active,,"West North Central",Silver,15
+Active,,"West North Central",Gold,6
+Active,,"South Atlantic",None,205
+Active,,"South Atlantic",Bronze,83
+Active,,"South Atlantic",Silver,51
+Active,,"South Atlantic",Gold,22
+Active,,"East South Central",None,54
+Active,,"East South Central",Bronze,24
+Active,,"East South Central",Silver,14
+Active,,"East South Central",Gold,7
+Active,,"West South Central",None,130
+Active,,"West South Central",Bronze,62
+Active,,"West South Central",Silver,28
+Active,,"West South Central",Gold,12
+Active,,"Mountain",None,64
+Active,,"Mountain",Bronze,35
+Active,,"Mountain",Silver,21
+Active,,"Mountain",Gold,9
+Active,,"Pacific",None,148
+Active,,"Pacific",Bronze,70
+Active,,"Pacific",Silver,41
+Active,,"Pacific",Gold,16
+Lapsed,S1,"New England",None,316
+Lapsed,S1,"New England",Bronze,163
+Lapsed,S1,"New England",Silver,81
+Lapsed,S1,"New England",Gold,34
+Lapsed,S1,"Middle Atlantic",None,742
+Lapsed,S1,"Middle Atlantic",Bronze,403
+Lapsed,S1,"Middle Atlantic",Silver,214
+Lapsed,S1,"Middle Atlantic",Gold,106
+Lapsed,S1,"East North Central",None,945
+Lapsed,S1,"East North Central",Bronze,405
+Lapsed,S1,"East North Central",Silver,284
+Lapsed,S1,"East North Central",Gold,109
+Lapsed,S1,"West North Central",None,422
+Lapsed,S1,"West North Central",Bronze,190
+Lapsed,S1,"West North Central",Silver,110
+Lapsed,S1,"West North Central",Gold,51
+Lapsed,S1,"South Atlantic",None,1567
+Lapsed,S1,"South Atlantic",Bronze,753
+Lapsed,S1,"South Atlantic",Silver,335
+Lapsed,S1,"South Atlantic",Gold,162
+Lapsed,S1,"East South Central",None,454
+Lapsed,S1,"East South Central",Bronze,198
+Lapsed,S1,"East South Central",Silver,123
+Lapsed,S1,"East South Central",Gold,47
+Lapsed,S1,"West South Central",None,977
+Lapsed,S1,"West South Central",Bronze,383
+Lapsed,S1,"West South Central",Silver,196
+Lapsed,S1,"West South Central",Gold,110
+Lapsed,S1,"Mountain",None,551
+Lapsed,S1,"Mountain",Bronze,213
+Lapsed,S1,"Mountain",Silver,118
+Lapsed,S1,"Mountain",Gold,52
+Lapsed,S1,"Pacific",None,1102
+Lapsed,S1,"Pacific",Bronze,560
+Lapsed,S1,"Pacific",Silver,313
+Lapsed,S1,"Pacific",Gold,123
+Lapsed,S2,"New England",None,262
+Lapsed,S2,"New England",Bronze,122
+Lapsed,S2,"New England",Silver,69
+Lapsed,S2,"New England",Gold,27
+Lapsed,S2,"Middle Atlantic",None,601
+Lapsed,S2,"Middle Atlantic",Bronze,340
+Lapsed,S2,"Middle Atlantic",Silver,157
+Lapsed,S2,"Middle Atlantic",Gold,76
+Lapsed,S2,"East North Central",None,905
+Lapsed,S2,"East North Central",Bronze,404
+Lapsed,S2,"East North Central",Silver,234
+Lapsed,S2,"East North Central",Gold,86
+Lapsed,S2,"West North Central",None,354
+Lapsed,S2,"West North Central",Bronze,191
+Lapsed,S2,"West North Central",Silver,102
+Lapsed,S2,"West North Central",Gold,44
+Lapsed,S2,"South Atlantic",None,1305
+Lapsed,S2,"South Atlantic",Bronze,482
+Lapsed,S2,"South Atlantic",Silver,278
+Lapsed,S2,"South Atlantic",Gold,134
+Lapsed,S2,"East South Central",None,320
+Lapsed,S2,"East South Central",Bronze,154
+Lapsed,S2,"East South Central",Silver,92
+Lapsed,S2,"East South Central",Gold,38
+Lapsed,S2,"West South Central",None,803
+Lapsed,S2,"West South Central",Bronze,296
+Lapsed,S2,"West South Central",Silver,155
+Lapsed,S2,"West South Central",Gold,82
+Lapsed,S2,"Mountain",None,452
+Lapsed,S2,"Mountain",Bronze,204
+Lapsed,S2,"Mountain",Silver,124
+Lapsed,S2,"Mountain",Gold,42
+Lapsed,S2,"Pacific",None,843
+Lapsed,S2,"Pacific",Bronze,493
+Lapsed,S2,"Pacific",Silver,251
+Lapsed,S2,"Pacific",Gold,96
+Lapsed,S3,"New England",None,199
+Lapsed,S3,"New England",Bronze,103
+Lapsed,S3,"New England",Silver,57
+Lapsed,S3,"New England",Gold,26
+Lapsed,S3,"Middle Atlantic",None,536
+Lapsed,S3,"Middle Atlantic",Bronze,243
+Lapsed,S3,"Middle Atlantic",Silver,126
+Lapsed,S3,"Middle Atlantic",Gold,53
+Lapsed,S3,"East North Central",None,676
+Lapsed,S3,"East North Central",Bronze,268
+Lapsed,S3,"East North Central",Silver,182
+Lapsed,S3,"East North Central",Gold,76
+Lapsed,S3,"West North Central",None,330
+Lapsed,S3,"West North Central",Bronze,135
+Lapsed,S3,"West North Central",Silver,70
+Lapsed,S3,"West North Central",Gold,35
+Lapsed,S3,"South Atlantic",None,1110
+Lapsed,S3,"South Atlantic",Bronze,472
+Lapsed,S3,"South Atlantic",Silver,230
+Lapsed,S3,"South Atlantic",Gold,99
+Lapsed,S3,"East South Central",None,253
+Lapsed,S3,"East South Central",Bronze,123
+Lapsed,S3,"East South Central",Silver,77
+Lapsed,S3,"East South Central",Gold,26
+Lapsed,S3,"West South Central",None,593
+Lapsed,S3,"West South Central",Bronze,237
+Lapsed,S3,"West South Central",Silver,154
+Lapsed,S3,"West South Central",Gold,71
+Lapsed,S3,"Mountain",None,402
+Lapsed,S3,"Mountain",Bronze,184
+Lapsed,S3,"Mountain",Silver,85
+Lapsed,S3,"Mountain",Gold,42
+Lapsed,S3,"Pacific",None,778
+Lapsed,S3,"Pacific",Bronze,350
+Lapsed,S3,"Pacific",Silver,221
+Lapsed,S3,"Pacific",Gold,75
+Lapsed,S4,"New England",None,211
+Lapsed,S4,"New England",Bronze,92
+Lapsed,S4,"New England",Silver,55
+Lapsed,S4,"New England",Gold,20
+Lapsed,S4,"Middle Atlantic",None,474
+Lapsed,S4,"Middle Atlantic",Bronze,208
+Lapsed,S4,"Middle Atlantic",Silver,141
+Lapsed,S4,"Middle Atlantic",Gold,59
+Lapsed,S4,"East North Central",None,702
+Lapsed,S4,"East North Central",Bronze,265
+Lapsed,S4,"East North Central",Silver,138
+Lapsed,S4,"East North Central",Gold,66
+Lapsed,S4,"West North Central",None,319
+Lapsed,S4,"West North Central",Bronze,132
+Lapsed,S4,"West North Central",Silver,75
+Lapsed,S4,"West North Central",Gold,35
+Lapsed,S4,"South Atlantic",None,912
+Lapsed,S4,"South Atlantic",Bronze,352
+Lapsed,S4,"South Atlantic",Silver,230
+Lapsed,S4,"South Atlantic",Gold,88
+Lapsed,S4,"East South Central",None,240
+Lapsed,S4,"East South Central",Bronze,120
+Lapsed,S4,"East South Central",Silver,70
+Lapsed,S4,"East South Central",Gold,28
+Lapsed,S4,"West South Central",None,492
+Lapsed,S4,"West South Central",Bronze,212
+Lapsed,S4,"West South Central",Silver,132
+Lapsed,S4,"West South Central",Gold,53
+Lapsed,S4,"Mountain",None,339
+Lapsed,S4,"Mountain",Bronze,162
+Lapsed,S4,"Mountain",Silver,86
+Lapsed,S4,"Mountain",Gold,31
+Lapsed,S4,"Pacific",None,755
+Lapsed,S4,"Pacific",Bronze,285
+Lapsed,S4,"Pacific",Silver,169
+Lapsed,S4,"Pacific",Gold,73
+Lapsed,S5,"New England",None,164
+Lapsed,S5,"New England",Bronze,68
+Lapsed,S5,"New England",Silver,37
+Lapsed,S5,"New England",Gold,21
+Lapsed,S5,"Middle Atlantic",None,400
+Lapsed,S5,"Middle Atlantic",Bronze,178
+Lapsed,S5,"Middle Atlantic",Silver,127
+Lapsed,S5,"Middle Atlantic",Gold,43
+Lapsed,S5,"East North Central",None,457
+Lapsed,S5,"East North Central",Bronze,271
+Lapsed,S5,"East North Central",Silver,120
+Lapsed,S5,"East North Central",Gold,52
+Lapsed,S5,"West North Central",None,265
+Lapsed,S5,"West North Central",Bronze,116
+Lapsed,S5,"West North Central",Silver,64
+Lapsed,S5,"West North Central",Gold,29
+Lapsed,S5,"South Atlantic",None,818
+Lapsed,S5,"South Atlantic",Bronze,394
+Lapsed,S5,"South Atlantic",Silver,211
+Lapsed,S5,"South Atlantic",Gold,76
+Lapsed,S5,"East South Central",None,216
+Lapsed,S5,"East South Central",Bronze,96
+Lapsed,S5,"East South Central",Silver,63
+Lapsed,S5,"East South Central",Gold,22
+Lapsed,S5,"West South Central",None,396
+Lapsed,S5,"West South Central",Bronze,224
+Lapsed,S5,"West South Central",Silver,117
+Lapsed,S5,"West South Central",Gold,47
+Lapsed,S5,"Mountain",None,240
+Lapsed,S5,"Mountain",Bronze,126
+Lapsed,S5,"Mountain",Silver,74
+Lapsed,S5,"Mountain",Gold,27
+Lapsed,S5,"Pacific",None,682
+Lapsed,S5,"Pacific",Bronze,272
+Lapsed,S5,"Pacific",Silver,135
+Lapsed,S5,"Pacific",Gold,63
+Lapsed,S6,"New England",None,136
+Lapsed,S6,"New England",Bronze,78
+Lapsed,S6,"New England",Silver,34
+Lapsed,S6,"New England",Gold,17
+Lapsed,S6,"Middle Atlantic",None,398
+Lapsed,S6,"Middle Atlantic",Bronze,201
+Lapsed,S6,"Middle Atlantic",Silver,114
+Lapsed,S6,"Middle Atlantic",Gold,38
+Lapsed,S6,"East North Central",None,539
+Lapsed,S6,"East North Central",Bronze,183
+Lapsed,S6,"East North Central",Silver,117
+Lapsed,S6,"East North Central",Gold,59
+Lapsed,S6,"West North Central",None,201
+Lapsed,S6,"West North Central",Bronze,85
+Lapsed,S6,"West North Central",Silver,62
+Lapsed,S6,"West North Central",Gold,24
+Lapsed,S6,"South Atlantic",None,695
+Lapsed,S6,"South Atlantic",Bronze,320
+Lapsed,S6,"South Atlantic",Silver,185
+Lapsed,S6,"South Atlantic",Gold,72
+Lapsed,S6,"East South Central",None,204
+Lapsed,S6,"East South Central",Bronze,100
+Lapsed,S6,"East South Central",Silver,59
+Lapsed,S6,"East South Central",Gold,22
+Lapsed,S6,"West South Central",None,459
+Lapsed,S6,"West South Central",Bronze,219
+Lapsed,S6,"West South Central",Silver,95
+Lapsed,S6,"West South Central",Gold,42
+Lapsed,S6,"Mountain",None,268
+Lapsed,S6,"Mountain",Bronze,99
+Lapsed,S6,"Mountain",Silver,71
+Lapsed,S6,"Mountain",Gold,28
+Lapsed,S6,"Pacific",None,586
+Lapsed,S6,"Pacific",Bronze,259
+Lapsed,S6,"Pacific",Silver,138
+Lapsed,S6,"Pacific",Gold,67
+Lapsed,S7,"New England",None,137
+Lapsed,S7,"New England",Bronze,55
+Lapsed,S7,"New England",Silver,35
+Lapsed,S7,"New England",Gold,11
+Lapsed,S7,"Middle Atlantic",None,281
+Lapsed,S7,"Middle Atlantic",Bronze,132
+Lapsed,S7,"Middle Atlantic",Silver,80
+Lapsed,S7,"Middle Atlantic",Gold,38
+Lapsed,S7,"East North Central",None,350
+Lapsed,S7,"East North Central",Bronze,158
+Lapsed,S7,"East North Central",Silver,101
+Lapsed,S7,"East North Central",Gold,43
+Lapsed,S7,"West North Central",None,199
+Lapsed,S7,"West North Central",Bronze,78
+Lapsed,S7,"West North Central",Silver,49
+Lapsed,S7,"West North Central",Gold,16
+Lapsed,S7,"South Atlantic",None,621
+Lapsed,S7,"South Atlantic",Bronze,226
+Lapsed,S7,"South Atlantic",Silver,129
+Lapsed,S7,"South Atlantic",Gold,64
+Lapsed,S7,"East South Central",None,155
+Lapsed,S7,"East South Central",Bronze,84
+Lapsed,S7,"East South Central",Silver,46
+Lapsed,S7,"East South Central",Gold,19
+Lapsed,S7,"West South Central",None,343
+Lapsed,S7,"West South Central",Bronze,169
+Lapsed,S7,"West South Central",Silver,95
+Lapsed,S7,"West South Central",Gold,32
+Lapsed,S7,"Mountain",None,231
+Lapsed,S7,"Mountain",Bronze,101
+Lapsed,S7,"Mountain",Silver,50
+Lapsed,S7,"Mountain",Gold,23
+Lapsed,S7,"Pacific",None,472
+Lapsed,S7,"Pacific",Bronze,222
+Lapsed,S7,"Pacific",Silver,107
+Lapsed,S7,"Pacific",Gold,52
+Lapsed,S8,"New England",None,57
+Lapsed,S8,"New England",Bronze,29
+Lapsed,S8,"New England",Silver,14
+Lapsed,S8,"New England",Gold,7
+Lapsed,S8,"Middle Atlantic",None,149
+Lapsed,S8,"Middle Atlantic",Bronze,84
+Lapsed,S8,"Middle Atlantic",Silver,36
+Lapsed,S8,"Middle Atlantic",Gold,16
+Lapsed,S8,"East North Central",None,189
+Lapsed,S8,"East North Central",Bronze,76
+Lapsed,S8,"East North Central",Silver,50
+Lapsed,S8,"East North Central",Gold,22
+Lapsed,S8,"West North Central",None,96
+Lapsed,S8,"West North Central",Bronze,45
+Lapsed,S8,"West North Central",Silver,22
+Lapsed,S8,"West North Central",Gold,11
+Lapsed,S8,"South Atlantic",None,311
+Lapsed,S8,"South Atlantic",Bronze,133
+Lapsed,S8,"South Atlantic",Silver,75
+Lapsed,S8,"South Atlantic",Gold,30
+Lapsed,S8,"East South Central",None,81
+Lapsed,S8,"East South Central",Bronze,38
+Lapsed,S8,"East South Central",Silver,20
+Lapsed,S8,"East South Central",Gold,9
+Lapsed,S8,"West South Central",None,181
+Lapsed,S8,"West South Central",Bronze,69
+Lapsed,S8,"West South Central",Silver,40
+Lapsed,S8,"West South Central",Gold,19
+Lapsed,S8,"Mountain",None,98
+Lapsed,S8,"Mountain",Bronze,45
+Lapsed,S8,"Mountain",Silver,28
+Lapsed,S8,"Mountain",Gold,10
+Lapsed,S8,"Pacific",None,243
+Lapsed,S8,"Pacific",Bronze,104
+Lapsed,S8,"Pacific",Silver,56
+Lapsed,S8,"Pacific",Gold,22
+Lapsed,,"New England",None,27
+Lapsed,,"New England",Bronze,16
+Lapsed,,"New England",Silver,7
+Lapsed,,"New England",Gold,3
+Lapsed,,"Middle Atlantic",None,88
+Lapsed,,"Middle Atlantic",Bronze,38
+Lapsed,,"Middle Atlantic",Silver,23
+Lapsed,,"Middle Atlantic",Gold,8
+Lapsed,,"East North Central",None,95
+Lapsed,,"East North Central",Bronze,48
+Lapsed,,"East North Central",Silver,25
+Lapsed,,"East North Central",Gold,11
+Lapsed,,"West North Central",None,40
+Lapsed,,"West North Central",Bronze,21
+Lapsed,,"West North Central",Silver,11
+Lapsed,,"West North Central",Gold,4
+Lapsed,,"South Atlantic",None,137
+Lapsed,,"South Atlantic",Bronze,60
+Lapsed,,"South Atlantic",Silver,40
+Lapsed,,"South Atlantic",Gold,15
+Lapsed,,"East South Central",None,37
+Lapsed,,"East South Central",Bronze,18
+Lapsed,,"East South Central",Silver,11
+Lapsed,,"East South Central",Gold,5
+Lapsed,,"West South Central",None,79
+Lapsed,,"West South Central",Bronze,38
+Lapsed,,"West South Central",Silver,20
+Lapsed,,"West South Central",Gold,10
+Lapsed,,"Mountain",None,55
+Lapsed,,"Mountain",Bronze,23
+Lapsed,,"Mountain",Silver,12
+Lapsed,,"Mountain",Gold,5
+Lapsed,,"Pacific",None,111
+Lapsed,,"Pacific",Bronze,45
+Lapsed,,"Pacific",Silver,28
+Lapsed,,"Pacific",Gold,11
